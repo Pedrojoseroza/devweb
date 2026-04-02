@@ -1,0 +1,174 @@
+:root{
+    --first-color: #996830;
+    --second-color: #C4A386;
+    --third-color: #E5D7CB; 
+}
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+ul li {
+    list-style-type: none;
+}
+
+/*Header*/
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5vw;
+    margin: 0 0 3vh 0;   
+}
+
+header h1 a {
+    font-size: 2rem;
+}
+header nav ul {
+    display: flex;
+    gap: 30px;
+    font-size: 1.5rem;
+    align-items: center;
+    margin-top: 10px;
+}
+header nav ul li a.contact {
+    color: #fff;
+    background-color: var(--first-color);
+    padding: 10px 20px;
+}
+/*Banner*/
+.banner {
+    margin: 0 0 20vh 0;
+}
+.banner div {
+    padding: 10vh 15vw;
+}
+.banner div h2 {
+    font-size: 4.5rem;
+    text-align: center;
+    margin: 10px 0 30px 0;
+    font-weight: normal;
+    color: rgb(56, 56, 56);
+}
+.banner div h2 span {
+    font-family: cursive;
+    font-weight: 300;
+}
+.banner div p {
+    text-align: center;
+    margin: 0 0 30px 0;
+    font-size: 1.5rem;
+}
+.banner img {
+    min-width: 100%;
+    max-width: 100vw;
+}
+/*About*/
+.about {
+    display: flex;
+    padding: 20px 5vw;
+    margin: 0 0 25vh 0;
+}
+.about div h2 {
+    color: var(--second-color);
+}
+.about div h3 {
+    font-size: 4.5rem;
+    color: rgb(56, 56, 56);
+}
+.about div p {
+    margin: 20px;
+    font-size: 1.4rem;
+}
+.about div:first-of-type {
+    padding: 0 5vw 0 0;
+}
+.about div:last-of-type {
+    display: flex;
+}
+.about div img {
+    margin: 0 10px;
+}
+/*Services*/
+.services {
+    padding: 20px 5vw;
+    margin: 0 0 15vh 0;
+}
+.services h2 {
+    color: var(--second-color);
+    margin-bottom: 10px;
+}
+.services h3 {
+    font-size: 4.5rem;
+    color: rgb(56, 56, 56);
+    margin-bottom: 10vh;
+}
+.services ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.services ul li div {
+    padding: 20px;
+    border: 2px gray solid;
+}
+.services ul li div img {
+    margin: 5vh 0 10vh 0;
+}
+.services ul li div h4 {
+    font-size: 2rem;
+}
+.services p {
+    margin: 10px 0;
+    font-size: 0.9rem;
+}
+/* Footer */
+footer {
+    border-top: #E5D7CB 2px solid;
+    margin: 0 5vw;
+    padding: 5vh 0;
+    display: flex;
+    justify-content: space-between;
+}
+footer p span {
+    color: var(--second-color);
+}
+footer nav {
+    display: flex;
+    align-items: center;
+}
+footer nav p {
+    margin: 0 10px 0 0;
+}
+footer nav ul {
+    display: flex;
+    gap: 10px;
+}
+footer nav ul li {
+    display: flex;
+    align-items: center;
+    border: gray 2px solid;
+    padding: 10px;
+    border-radius: 100%;
+}
+
+@media screen and (max-width: 900px) {   
+    .about div img {
+    margin: 0 10px;
+    max-width: 20vw;
+    max-height: 40vh;
+}    
+    .services ul {
+        display: block;
+    }
+    .services img {
+        margin: 20px 0 30px;
+    }
+.services ul li h4 {
+    font-size: 1rem;
+}
+}
